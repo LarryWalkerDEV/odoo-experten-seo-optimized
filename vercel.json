@@ -1,0 +1,225 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(jpg|jpeg|png|webp|svg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(html)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(woff2|woff|ttf|eot)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.odoo-experten-deutschland.de"
+        }
+      ],
+      "destination": "https://odoo-experten-deutschland.de/$1",
+      "permanent": true
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/favicon.svg",
+      "permanent": true
+    },
+    {
+      "source": "/cdn-cgi/(.*)",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/odoo/odoo-crm-grundlagen",
+      "destination": "/odoo/odoo-crm",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/dsgvo-compliance-guide",
+      "destination": "/odoo/19-odoo-19-compliance-legal",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/odoo-dsgvo-compliance",
+      "destination": "/odoo/19-odoo-19-compliance-legal",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/odoo-beratung",
+      "destination": "/odoo/odoo-consulting",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/odoo-dashboard",
+      "destination": "/odoo/odoo-business-intelligence",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/odoo-schulungen",
+      "destination": "/odoo/odoo-training",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/odoo-datenimport",
+      "destination": "/odoo/odoo-migration",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/odoo-projektplanung",
+      "destination": "/odoo/odoo-implementation-best-practices",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/performance-tuning",
+      "destination": "/odoo/odoo-performance",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/odoo-performance-optimierung",
+      "destination": "/odoo/odoo-performance",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/backup-strategien-best-practices",
+      "destination": "/odoo/odoo-backup",
+      "permanent": true
+    },
+    {
+      "source": "/odoo/upgrade-kosten-kalkulation",
+      "destination": "/odoo/odoo-kosten",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-19/ki-integration",
+      "destination": "/odoo-19/19-odoo-19-ki-features-business",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-19/neue-features-funktionen",
+      "destination": "/odoo-19/19-odoo-19-neue-features",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-19/odoo-19-implementierung",
+      "destination": "/odoo-19/19-odoo-19-implementation-guide",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-19/odoo-19-migration-kosten",
+      "destination": "/odoo-19/19-odoo-19-migration-kosten",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-19/ki-funktionen",
+      "destination": "/odoo-19/19-odoo-19-ki-features-business",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/odoo-local-hosting-regional",
+      "destination": "/odoo-hosting/hosting-odoo-local-hosting-regional",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/dsgvo-compliance",
+      "destination": "/odoo-hosting/hosting-odoo-hosting-deutschland-dsgvo",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/odoo-hosting-roi-analysis",
+      "destination": "/odoo-hosting/hosting-odoo-hosting-roi-analysis",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/odoo-hosting-optionen",
+      "destination": "/odoo-hosting/hosting-odoo-hosting-solutions",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/odoo-managed-services",
+      "destination": "/odoo-hosting/hosting-odoo-managed-services",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/odoo-sh-vergleich",
+      "destination": "/odoo-hosting/odoo-cloud-vs-on-premise",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/hosting-sicherheit",
+      "destination": "/odoo-hosting/odoo-hosting-sicherheit",
+      "permanent": true
+    },
+    {
+      "source": "/odoo-hosting/cloud-vs-onpremise",
+      "destination": "/odoo-hosting/odoo-cloud-vs-on-premise",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/odoo-19/",
+      "destination": "/odoo-19/index.html"
+    },
+    {
+      "source": "/odoo-hosting/",
+      "destination": "/odoo-hosting/index.html"
+    },
+    {
+      "source": "/odoo/",
+      "destination": "/odoo/index.html"
+    }
+  ]
+}

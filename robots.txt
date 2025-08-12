@@ -1,15 +1,64 @@
+# Robots.txt for odoo-experten-deutschland.de
+# Last updated: 2025-08-11
+
+# Default crawler settings
 User-agent: *
 Allow: /
-Crawl-delay: 1
+Crawl-delay: 0
 
-# Prevent crawling of www subdomain to avoid duplicate content
+# Block Cloudflare and system paths
+User-agent: *
+Disallow: /cdn-cgi/
+Disallow: /.well-known/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: *.json$
+Disallow: *.md$
+Disallow: *.sh$
+Disallow: *.js$
+Disallow: *.map$
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 0
+
+# Block bad bots
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Block duplicate content from www subdomain
 User-agent: *
 Disallow: https://www.odoo-experten-deutschland.de/
+Disallow: http://www.odoo-experten-deutschland.de/
+Disallow: http://odoo-experten-deutschland.de/
 
-# Sitemap location (canonical domain only)
+# Sitemap locations
 Sitemap: https://odoo-experten-deutschland.de/sitemap.xml
-
-# Additional directives for search engines
-Host: odoo-experten-deutschland.de
-# RSS Feed
 Sitemap: https://odoo-experten-deutschland.de/rss.xml
+
+# Preferred domain
+Host: odoo-experten-deutschland.de

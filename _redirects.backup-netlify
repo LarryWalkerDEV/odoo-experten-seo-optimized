@@ -216,12 +216,27 @@ https://www.odoo-experten-deutschland.de/* https://odoo-experten-deutschland.de/
 /odoo-hosting/odoo-managed-services /odoo-hosting/hosting-odoo-managed-services.html 301
 /odoo-hosting/odoo-sh-vergleich /odoo-hosting/odoo-cloud-vs-on-premise.html 301
 /odoo-hosting/hosting-sicherheit /odoo-hosting/odoo-hosting-sicherheit.html 301
+/odoo-hosting/cloud-vs-onpremise /odoo-hosting/odoo-cloud-vs-on-premise.html 301
 /odoo/odoo-crm-grundlagen /odoo/odoo-crm.html 301
 /odoo/dsgvo-compliance-guide /odoo/19-odoo-19-compliance-legal.html 301
 /odoo/odoo-dsgvo-compliance /odoo/19-odoo-19-compliance-legal.html 301
 /odoo/odoo-beratung /odoo/odoo-consulting.html 301
 /odoo/odoo-dashboard /odoo/odoo-business-intelligence.html 301
+/odoo/odoo-schulungen /odoo/odoo-training.html 301
+/odoo/odoo-datenimport /odoo/odoo-migration.html 301
+/odoo/odoo-projektplanung /odoo/odoo-implementation-best-practices.html 301
+/odoo/performance-tuning /odoo/odoo-performance.html 301
+/odoo/odoo-performance-optimierung /odoo/odoo-performance.html 301
+/odoo/backup-strategien-best-practices /odoo/odoo-backup.html 301
+/odoo/upgrade-kosten-kalkulation /odoo/odoo-kosten.html 301
 /odoo-19/ki-integration /odoo-19/19-odoo-19-ki-features-business.html 301
+/odoo-19/neue-features-funktionen /odoo-19/19-odoo-19-neue-features.html 301
+/odoo-19/odoo-19-implementierung /odoo-19/19-odoo-19-implementation-guide.html 301
+/odoo-19/odoo-19-migration-kosten /odoo-19/19-odoo-19-migration-kosten.html 301
+/odoo-19/ki-funktionen /odoo-19/19-odoo-19-ki-features-business.html 301
+/odoo-hosting/odoo-local-hosting-regional /odoo-hosting/hosting-odoo-local-hosting-regional.html 301
+/odoo-hosting/dsgvo-compliance /odoo-hosting/hosting-odoo-hosting-deutschland-dsgvo.html 301
+/odoo-hosting/odoo-hosting-roi-analysis /odoo-hosting/hosting-odoo-hosting-roi-analysis.html 301
 
 # Handle root-level requests for missing pages
 /odoo-hosting-rechner /odoo-hosting-rechner.html 301
