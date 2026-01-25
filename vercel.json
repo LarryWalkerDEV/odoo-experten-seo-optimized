@@ -62,17 +62,6 @@
   ],
   "redirects": [
     {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.odoo-experten-deutschland.de"
-        }
-      ],
-      "destination": "https://odoo-experten-deutschland.de/$1",
-      "permanent": true
-    },
-    {
       "source": "/favicon.ico",
       "destination": "/favicon.svg",
       "permanent": true
