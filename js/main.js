@@ -1,4 +1,5 @@
 // Main JavaScript for the website
+// v2.0 - Simplified, no animations
 
 // Mobile menu toggle
 document.addEventListener('DOMContentLoaded', function() {
@@ -19,9 +20,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Add smooth scrolling
     initSmoothScrolling();
-
-    // Initialize animations on scroll
-    initScrollAnimations();
 });
 
 // Cookie consent management - moved to cookie-consent.js
@@ -66,27 +64,8 @@ function initSmoothScrolling() {
     });
 }
 
-// Scroll animations
-function initScrollAnimations() {
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -100px 0px'
-    };
-
-    const observer = new IntersectionObserver(function(entries) {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
-
-    // Observe all elements with animation classes
-    document.querySelectorAll('.animate-fade-in, .animate-fade-up, .animate-scale-in').forEach(el => {
-        observer.observe(el);
-    });
-}
+// Scroll animations removed in v2.0 for reliability
+// Static rendering ensures hero and content always display correctly
 
 // Utility function to create loading spinner
 function createLoadingSpinner() {
