@@ -1,10 +1,10 @@
 {
-  "totalPages": 207,
+  "totalPages": 256,
   "sections": {
-    "odoo": 51,
+    "odoo": 96,
     "odoo-19": 79,
-    "odoo-hosting": 72,
+    "odoo-hosting": 76,
     "root": 5
   },
-  "generated": "2026-01-25T10:10:38.247Z"
+  "generated": "2026-01-25T11:49:18.624Z"
 }

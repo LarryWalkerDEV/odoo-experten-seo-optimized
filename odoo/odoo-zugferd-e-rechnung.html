@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Odoo ZUGFeRD 2026: Hybride E-Rechnungen mit PDF und XML erstellen. ZUGFeRD 2.1/2.2 Profile, EN 16931 konform und perfekt für B2B-Rechnungen in Deutschland.">
+    <meta name="keywords" content="odoo zugferd, odoo zugferd rechnung, odoo e-rechnung pdf, odoo factur-x, odoo hybridrechnung">
+    <meta name="author" content="Odoo Experten Deutschland">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung.html">
+    <meta property="og:title" content="Odoo ZUGFeRD 2026: Hybride E-Rechnungen erstellen">
+    <meta property="og:description" content="Odoo ZUGFeRD 2026: Hybride E-Rechnungen mit PDF und XML erstellen. ZUGFeRD 2.1/2.2 Profile, EN 16931 konform und perfekt für B2B-Rechnungen in Deutschland.">
+    <meta property="og:image" content="https://odoo-experten-deutschland.de/images/Logo-original.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung.html">
+    <meta property="twitter:title" content="Odoo ZUGFeRD 2026: Hybride E-Rechnungen erstellen">
+    <meta property="twitter:description" content="Odoo ZUGFeRD 2026: Hybride E-Rechnungen mit PDF und XML erstellen. ZUGFeRD 2.1/2.2 Profile, EN 16931 konform und perfekt für B2B-Rechnungen in Deutschland.">
+    <meta property="twitter:image" content="https://odoo-experten-deutschland.de/images/Logo-original.png">
+
+    <title>Odoo ZUGFeRD 2026: Hybride E-Rechnungen erstellen - Odoo Experten Deutschland</title>
+
+    <link rel="canonical" href="https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung.html">
+    <link rel="alternate" hreflang="de" href="https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung.html">
+    <link rel="alternate" hreflang="x-default" href="https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung.html">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="alternate" type="application/rss+xml" title="Odoo Experten Deutschland RSS Feed" href="https://odoo-experten-deutschland.de/rss.xml">
+
+    <meta name="geo.region" content="DE">
+    <meta name="geo.placename" content="Deutschland">
+    <meta name="language" content="German">
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen ZUGFeRD und XRechnung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ZUGFeRD ist ein Hybridformat: PDF mit eingebettetem XML. XRechnung ist reines XML ohne visuelle Darstellung. ZUGFeRD eignet sich besser für B2B, da der Empfänger die Rechnung auch ohne spezielle Software lesen kann. XRechnung ist für öffentliche Auftraggeber vorgeschrieben."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welches ZUGFeRD-Profil soll ich verwenden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Für die meisten Anwendungsfälle empfiehlt sich das Profil EN 16931 (Comfort). Es enthält alle Pflichtangaben und ist mit XRechnung kompatibel. Das Basic-Profil reicht für einfache Rechnungen, Extended für komplexe Szenarien mit Zusatzinformationen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann Odoo ZUGFeRD-Rechnungen einlesen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, Odoo kann ZUGFeRD-Rechnungen automatisch einlesen und verarbeiten. Das XML wird extrahiert und die Rechnungsdaten werden als Eingangsrechnung angelegt. Dies reduziert manuelle Erfassung und beschleunigt die Kreditorenbuchhaltung erheblich."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Article Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Odoo ZUGFeRD 2026: Hybride E-Rechnungen erstellen",
+      "description": "Odoo ZUGFeRD 2026: Hybride E-Rechnungen mit PDF und XML erstellen. ZUGFeRD 2.1/2.2 Profile, EN 16931 konform und perfekt für B2B-Rechnungen in Deutschland.",
+      "url": "https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung.html",
+      "datePublished": "2026-01-25",
+      "dateModified": "2026-01-25",
+      "author": {
+        "@type": "Organization",
+        "name": "Odoo Experten Deutschland"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Odoo Experten Deutschland",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://odoo-experten-deutschland.de/images/Logo-original.png"
+        }
+      }
+    }
+    </script>
+
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://odoo-experten-deutschland.de"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Odoo Grundlagen",
+          "item": "https://odoo-experten-deutschland.de/odoo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ZUGFeRD",
+          "item": "https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container nav-container">
+            <a href="/" class="nav-logo">
+                <picture>
+                    <source srcset="/images/optimized/logo-80x80.webp 1x, /images/optimized/logo-120x120.webp 2x" type="image/webp">
+                    <source srcset="/images/optimized/logo-80x80.png 1x, /images/optimized/logo-120x120.png 2x" type="image/png">
+                    <img src="/images/optimized/logo-80x80.png" alt="Odoo Experten Deutschland Logo" width="40" height="40" loading="lazy">
+                </picture>
+            </a>
+
+            <button class="mobile-menu-button" id="mobile-menu-button">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18"></path>
+                </svg>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="/" class="nav-link">Start</a></li>
+                <li><a href="/odoo/" class="nav-link">Odoo Grundlagen</a></li>
+                <li><a href="/odoo-19/" class="nav-link">Odoo 19</a></li>
+                <li><a href="/odoo-hosting/" class="nav-link">Hosting</a></li>
+                <li><a href="/odoo-hosting-rechner.html" class="nav-link">Kostenrechner</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <article class="py-12">
+            <div class="container" style="max-width: 768px;">
+                <nav class="breadcrumbs">
+                    <a href="/" class="breadcrumb-link">Start</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <a href="/odoo/" class="breadcrumb-link">Odoo Grundlagen</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span class="breadcrumb-current">ZUGFeRD</span>
+                </nav>
+
+                <header class="mb-8">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Odoo ZUGFeRD 2026: Hybride E-Rechnungen erstellen</h1>
+                    <p class="text-xl text-gray-600 mb-6">Erfahren Sie, wie Sie mit Odoo ZUGFeRD-Rechnungen erstellen, die sowohl menschenlesbar als auch maschinenverarbeitbar sind - der ideale Standard für B2B-Rechnungen.</p>
+
+                    <div class="flex items-center gap-4 text-sm text-gray-500">
+                        <span>Von Odoo Experten</span>
+                        <span>•</span>
+                        <span>Aktualisiert: Januar 2026</span>
+                        <span>•</span>
+                        <span>1600 Wörter</span>
+                    </div>
+                </header>
+
+                <div class="article-content">
+                    <div class="quick-overview">
+                        <h2>Auf einen Blick</h2>
+                        <ul class="overview-list">
+                            <li>ZUGFeRD: PDF mit eingebettetem XML (Hybridformat)</li>
+                            <li>Profile: Minimum, Basic, EN 16931 (Comfort), Extended</li>
+                            <li>Kompatibel mit Factur-X (französisches Pendant)</li>
+                            <li>Ideal für B2B: Menschenlesbar und maschinenverarbeitbar</li>
+                            <li>Automatische Eingangsrechnungsverarbeitung in Odoo</li>
+                        </ul>
+                    </div>
+
+                    <section class="content-section">
+                        <h2>Was ist ZUGFeRD?</h2>
+                        <p><strong>ZUGFeRD</strong> (Zentraler User Guide des Forums elektronische Rechnung Deutschland) ist ein deutsches Format für elektronische Rechnungen. Das Besondere: Es kombiniert ein PDF-Dokument mit eingebetteten XML-Daten zu einem Hybridformat.</p>
+
+                        <p>Diese Kombination bietet erhebliche Vorteile: Der Empfänger kann die Rechnung wie gewohnt als PDF öffnen und lesen. Gleichzeitig kann sein System die eingebetteten XML-Daten automatisch extrahieren und verarbeiten. Kein Medienbruch, keine manuelle Dateneingabe.</p>
+
+                        <p>ZUGFeRD wurde vom Forum elektronische Rechnung Deutschland (FeRD) entwickelt und ist seit 2014 verfügbar. Die aktuelle Version ZUGFeRD 2.1/2.2 basiert auf der europäischen Norm EN 16931 und ist mit dem französischen Format Factur-X identisch - beide Standards wurden harmonisiert.</p>
+
+                        <p>Für Unternehmen, die <a href="/odoo/odoo-buchhaltung-finanzen.html">Odoo für die Buchhaltung</a> nutzen, bietet ZUGFeRD eine praktische Lösung: Sie können Rechnungen erstellen, die von jedem Empfänger verarbeitet werden können, unabhängig von dessen technischer Ausstattung.</p>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>ZUGFeRD-Profile im Überblick</h2>
+                        <p>ZUGFeRD definiert verschiedene Profile mit unterschiedlichem Detaillierungsgrad:</p>
+
+                        <h3>Minimum</h3>
+                        <p>Das einfachste Profil enthält nur grundlegende Rechnungsdaten: Rechnungsnummer, Datum, Bruttobetrag und Zahlungsempfänger. Es genügt nicht den Anforderungen der E-Rechnungspflicht, kann aber für einfache Anwendungsfälle ausreichen.</p>
+
+                        <h3>Basic</h3>
+                        <p>Das Basic-Profil enthält alle Pflichtangaben einer ordnungsgemäßen Rechnung: Einzelpositionen, Steuerbeträge, Zahlungsinformationen. Es ist geeignet für Standardrechnungen ohne besondere Anforderungen.</p>
+
+                        <h3>EN 16931 (Comfort)</h3>
+                        <p>Dieses Profil entspricht der europäischen Norm EN 16931 und ist vollständig kompatibel mit <a href="/odoo/odoo-xrechnung-elektronisch.html">XRechnung</a>. Es enthält erweiterte Informationen wie Bestellreferenzen, Lieferadresse und detaillierte Steuerinformationen. Für die meisten Geschäftsszenarien ist dies die empfohlene Wahl.</p>
+
+                        <h3>Extended</h3>
+                        <p>Das umfangreichste Profil ermöglicht zusätzliche Informationen wie Transportdaten, erweiterte Zahlungsbedingungen oder branchenspezifische Angaben. Es wird für komplexe Lieferketten und spezielle Anforderungen verwendet.</p>
+
+                        <h3>Empfehlung für die Praxis</h3>
+                        <p>Für deutsche Unternehmen empfehlen wir das Profil EN 16931. Es erfüllt alle gesetzlichen Anforderungen, ist mit XRechnung kompatibel und bietet ausreichend Flexibilität für die meisten Geschäftsvorfälle.</p>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>ZUGFeRD in Odoo einrichten</h2>
+                        <p>Die Konfiguration von ZUGFeRD in Odoo umfasst mehrere Schritte:</p>
+
+                        <h3>Schritt 1: Module installieren</h3>
+                        <p>Das ZUGFeRD-Modul ist in Odoo Enterprise im E-Invoice-Paket enthalten. Aktivieren Sie das Modul account_edi_ubl_cii und konfigurieren Sie es für das ZUGFeRD-Format. In der Community-Version sind externe Module erforderlich.</p>
+
+                        <h3>Schritt 2: PDF-Vorlage konfigurieren</h3>
+                        <p>Die PDF-Darstellung der ZUGFeRD-Rechnung basiert auf Ihrer Rechnungsvorlage. Stellen Sie sicher, dass alle Pflichtangaben enthalten sind und das Layout professionell wirkt. Das PDF ist das Erste, was Ihr Kunde sieht.</p>
+
+                        <h3>Schritt 3: Profil wählen</h3>
+                        <p>Legen Sie das Standard-ZUGFeRD-Profil fest. Für die meisten Unternehmen ist EN 16931 die richtige Wahl. Das Profil kann auch kundenindividuell eingestellt werden.</p>
+
+                        <h3>Schritt 4: Stammdaten prüfen</h3>
+                        <p>Für gültige ZUGFeRD-Rechnungen müssen alle Stammdaten vollständig sein:</p>
+                        <ul>
+                            <li>Unternehmensdaten: Name, Adresse, USt-IdNr., Bankverbindung</li>
+                            <li>Kundendaten: Name, Adresse, ggf. USt-IdNr.</li>
+                            <li>Produktdaten: Bezeichnung, Mengeneinheit, Steuersatz</li>
+                        </ul>
+
+                        <h3>Schritt 5: Testlauf</h3>
+                        <p>Erstellen Sie eine Testrechnung und prüfen Sie sowohl das PDF als auch das eingebettete XML. Mit Tools wie dem ZUGFeRD-Validator können Sie die technische Konformität verifizieren.</p>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>ZUGFeRD-Rechnungen erstellen</h2>
+                        <p>Der Workflow für ZUGFeRD-Rechnungen in Odoo:</p>
+
+                        <h3>Ausgangsrechnungen</h3>
+                        <p>Erstellen Sie die <a href="/odoo/odoo-rechnungen-erstellen.html">Rechnung</a> wie gewohnt aus Aufträgen oder manuell. Beim Buchen der Rechnung generiert Odoo automatisch das ZUGFeRD-PDF. Das XML wird in die PDF-Datei eingebettet und ist für den Empfänger unsichtbar, aber maschinell auslesbar.</p>
+
+                        <h3>Versand per E-Mail</h3>
+                        <p>Die ZUGFeRD-Rechnung wird als PDF-Anhang per E-Mail versendet. Der Empfänger kann das PDF wie gewohnt öffnen und drucken. Wenn sein System ZUGFeRD unterstützt, werden die Daten automatisch extrahiert.</p>
+
+                        <h3>Manueller Download</h3>
+                        <p>Alternativ kann das ZUGFeRD-PDF direkt aus Odoo heruntergeladen werden. Dies ist nützlich, wenn Rechnungen über Kundenportale oder andere Kanäle bereitgestellt werden sollen.</p>
+
+                        <h3>Archivierung</h3>
+                        <p>Die erstellten ZUGFeRD-Rechnungen werden automatisch in Odoo archiviert. Sowohl das PDF als auch die XML-Daten sind dauerhaft verfügbar und erfüllen die <a href="/odoo/odoo-gobd-konform.html">GoBD-Anforderungen</a> an die Aufbewahrung.</p>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>ZUGFeRD-Rechnungen empfangen und verarbeiten</h2>
+                        <p>Odoo kann eingehende ZUGFeRD-Rechnungen automatisch verarbeiten:</p>
+
+                        <h3>Automatische Erkennung</h3>
+                        <p>Wenn eine ZUGFeRD-Rechnung per E-Mail eingeht oder hochgeladen wird, erkennt Odoo automatisch das eingebettete XML. Die Rechnungsdaten werden extrahiert und zur Prüfung angezeigt.</p>
+
+                        <h3>Eingangsrechnung anlegen</h3>
+                        <p>Aus den extrahierten Daten wird ein Entwurf für eine Eingangsrechnung erstellt. Die wesentlichen Felder sind bereits ausgefüllt:</p>
+                        <ul>
+                            <li>Lieferant (basierend auf Name oder USt-IdNr.)</li>
+                            <li>Rechnungsnummer und -datum</li>
+                            <li>Positionen mit Mengen, Preisen und Steuern</li>
+                            <li>Zahlungsinformationen und Fälligkeit</li>
+                        </ul>
+
+                        <h3>Prüfung und Freigabe</h3>
+                        <p>Der Buchhalter prüft die extrahierten Daten und ergänzt bei Bedarf fehlende Informationen wie Kostenstellen oder Projekte. Nach der Prüfung kann die Rechnung gebucht werden.</p>
+
+                        <h3>Abgleich mit Bestellungen</h3>
+                        <p>Wenn in Odoo eine passende Bestellung existiert, kann die Eingangsrechnung automatisch abgeglichen werden. Das System prüft Mengen, Preise und Konditionen und markiert Abweichungen.</p>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>ZUGFeRD vs. XRechnung: Wann welches Format?</h2>
+                        <p>Beide Formate haben ihre Berechtigung:</p>
+
+                        <h3>ZUGFeRD verwenden für:</h3>
+                        <ul>
+                            <li>B2B-Geschäftsverkehr mit privaten Unternehmen</li>
+                            <li>Kunden, die PDF-Rechnungen benötigen</li>
+                            <li>Internationale Geschäftspartner (Factur-X kompatibel)</li>
+                            <li>Empfänger ohne spezielle E-Rechnungssoftware</li>
+                        </ul>
+
+                        <h3>XRechnung verwenden für:</h3>
+                        <ul>
+                            <li>Öffentliche Auftraggeber (Pflicht)</li>
+                            <li>Empfänger, die explizit XRechnung fordern</li>
+                            <li>Übermittlung via Peppol-Netzwerk</li>
+                            <li>Automatisierte Verarbeitung ohne PDF</li>
+                        </ul>
+
+                        <h3>Hybride Strategie</h3>
+                        <p>Viele Unternehmen nutzen beide Formate: ZUGFeRD für Geschäftskunden, XRechnung für öffentliche Auftraggeber. In Odoo können Sie das bevorzugte Format pro Kunde hinterlegen, sodass automatisch das richtige Format generiert wird.</p>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>Technische Details und Validierung</h2>
+                        <p>Für technisch Interessierte einige Details zur ZUGFeRD-Implementierung:</p>
+
+                        <h3>PDF/A-3</h3>
+                        <p>ZUGFeRD basiert auf dem PDF/A-3 Standard, der die Einbettung von Anhängen in PDFs erlaubt. Das XML-Dokument wird als Attachment in das PDF eingebettet und kann mit entsprechenden Tools extrahiert werden.</p>
+
+                        <h3>Cross Industry Invoice (CII)</h3>
+                        <p>Die XML-Struktur basiert auf dem UN/CEFACT Cross Industry Invoice Standard. Dieser internationale Standard gewährleistet Interoperabilität mit anderen Systemen und Ländern.</p>
+
+                        <h3>Validierung</h3>
+                        <p>ZUGFeRD-Rechnungen sollten vor dem Versand validiert werden. Prüfpunkte sind:</p>
+                        <ul>
+                            <li>Syntaktische Korrektheit des XML</li>
+                            <li>Vollständigkeit der Pflichtfelder</li>
+                            <li>Konsistenz zwischen PDF und XML</li>
+                            <li>Korrektes Profil (Minimum, Basic, EN 16931, Extended)</li>
+                        </ul>
+
+                        <h3>Fehlerbehandlung</h3>
+                        <p>Häufige Validierungsfehler und deren Behebung:</p>
+                        <ul>
+                            <li><strong>Fehlende USt-IdNr.:</strong> Beim Rechnungssteller hinterlegen</li>
+                            <li><strong>Ungültige Mengeneinheit:</strong> Einheiten-Mapping prüfen</li>
+                            <li><strong>Betragsinkonsistenz:</strong> Rundungsdifferenzen korrigieren</li>
+                        </ul>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>Kosten und Implementierung</h2>
+                        <p>Die Einführung von ZUGFeRD in Odoo ist kostengünstig:</p>
+
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>Position</th>
+                                    <th>Einmalig</th>
+                                    <th>Monatlich</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>ZUGFeRD-Modul (in Enterprise enthalten)</td>
+                                    <td>0 Euro</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td>Konfiguration und PDF-Anpassung</td>
+                                    <td>500-1.000 Euro</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td>Schulung Rechnungswesen</td>
+                                    <td>300-800 Euro</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td>Eingangsrechnungs-Workflow</td>
+                                    <td>500-1.500 Euro</td>
+                                    <td>-</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <p>Die Gesamtinvestition für ZUGFeRD liegt typischerweise zwischen 1.300 und 3.300 Euro. Der ROI ist schnell erreicht durch reduzierte manuelle Erfassung bei Eingangsrechnungen und beschleunigte Zahlungseingänge.</p>
+                    </section>
+
+                    <section class="content-section">
+                        <h2>Best Practices für ZUGFeRD</h2>
+                        <p>Empfehlungen aus der Praxis:</p>
+
+                        <h3>Konsistentes Branding</h3>
+                        <p>Gestalten Sie das PDF-Layout professionell und konsistent mit Ihrem Corporate Design. Das PDF ist das Aushängeschild Ihres Unternehmens gegenüber dem Kunden.</p>
+
+                        <h3>Vollständige Stammdaten</h3>
+                        <p>Pflegen Sie Ihre Stammdaten sorgfältig. Fehlende oder falsche Daten führen zu Validierungsfehlern oder Verarbeitungsproblemen beim Empfänger.</p>
+
+                        <h3>Regelmäßige Validierung</h3>
+                        <p>Prüfen Sie Ihre ZUGFeRD-Rechnungen regelmäßig mit einem Validator. So erkennen Sie Probleme, bevor Kunden sich beschweren.</p>
+
+                        <h3>Kommunikation mit Kunden</h3>
+                        <p>Informieren Sie Ihre Kunden über die Umstellung auf ZUGFeRD. Manche Empfänger sind sich nicht bewusst, dass die PDF-Rechnung maschinenlesbare Daten enthält.</p>
+                    </section>
+
+                    <div class="conclusion">
+                        <h2>Fazit</h2>
+                        <p>ZUGFeRD ist das ideale Format für elektronische Rechnungen im B2B-Bereich. Die Kombination aus lesbarem PDF und maschinenverarbeitbarem XML bietet maximale Flexibilität. Der Empfänger kann die Rechnung wie gewohnt lesen, sein System kann die Daten automatisch verarbeiten. Mit Odoo erstellen Sie ZUGFeRD-Rechnungen ohne zusätzlichen Aufwand - das Format wird automatisch beim Rechnungsversand generiert. Gleichzeitig profitieren Sie von der automatischen Verarbeitung eingehender ZUGFeRD-Rechnungen. Die Investition ist überschaubar, der Nutzen durch reduzierte manuelle Arbeit und schnellere Prozesse erheblich.</p>
+                    </div>
+                </div>
+
+                <section class="related-articles">
+                    <h2>Verwandte Artikel</h2>
+                    <div class="related-articles-grid">
+                        <a href="/odoo/odoo-buchhaltung-finanzen.html" class="related-article-card">
+                            <h3>Odoo Buchhaltung</h3>
+                            <span class="read-more">Weiterlesen</span>
+                        </a>
+                        <a href="/odoo/odoo-rechnungen-erstellen.html" class="related-article-card">
+                            <h3>Rechnungen erstellen</h3>
+                            <span class="read-more">Weiterlesen</span>
+                        </a>
+                        <a href="/odoo/odoo-xrechnung-elektronisch.html" class="related-article-card">
+                            <h3>XRechnung</h3>
+                            <span class="read-more">Weiterlesen</span>
+                        </a>
+                        <a href="/odoo/odoo-security.html" class="related-article-card">
+                            <h3>Odoo Security</h3>
+                            <span class="read-more">Weiterlesen</span>
+                        </a>
+                    </div>
+                </section>
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <picture>
+                        <source srcset="/images/optimized/logo-80x80.webp 1x, /images/optimized/logo-120x120.webp 2x" type="image/webp">
+                        <source srcset="/images/optimized/logo-80x80.png 1x, /images/optimized/logo-120x120.png 2x" type="image/png">
+                        <img src="/images/optimized/logo-80x80.png" alt="Odoo Experten Deutschland Logo" width="40" height="40" loading="lazy">
+                    </picture>
+                    <p class="text-gray-400">
+                        Unabhängiges Wissensportal für Odoo ERP in Deutschland.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Kategorien</h3>
+                    <ul class="footer-links">
+                        <li><a href="/odoo/" class="footer-link">Odoo Grundlagen</a></li>
+                        <li><a href="/odoo-19/" class="footer-link">Odoo 19 Features</a></li>
+                        <li><a href="/odoo-hosting/" class="footer-link">Hosting-Lösungen</a></li>
+                        <li><a href="/odoo-hosting-rechner.html" class="footer-link">Kostenrechner</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Beliebte Artikel</h3>
+                    <ul class="footer-links">
+                        <li><a href="/odoo/was-ist-odoo.html" class="footer-link">Was ist Odoo?</a></li>
+                        <li><a href="/odoo/odoo-kosten.html" class="footer-link">Odoo Kosten</a></li>
+                        <li><a href="/odoo/odoo-vs-sap-vergleich.html" class="footer-link">Odoo vs SAP</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Rechtliches</h3>
+                    <ul class="footer-links">
+                        <li><a href="/impressum.html" class="footer-link">Impressum</a></li>
+                        <li><a href="/datenschutz.html" class="footer-link">Datenschutzerklärung</a></li>
+                        <li><a href="/cookie-richtlinien.html" class="footer-link">Cookie-Richtlinien</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2025 Odoo Experten Deutschland. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

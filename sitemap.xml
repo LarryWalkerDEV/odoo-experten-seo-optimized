@@ -886,6 +886,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo-hosting/odoo-hosting-muenchen</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo-hosting/odoo-hosting-oesterreich</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -910,7 +916,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo-hosting/odoo-hosting-schweiz-komplett</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo-hosting/odoo-hosting-sicherheit</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo-hosting/odoo-hosting-wien</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo-hosting/odoo-hosting-zuerich</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -970,6 +994,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-angebot-erstellen</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-anpassungen-entwicklung</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -988,7 +1018,19 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-automatische-aktionen</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-backup</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-buchhaltung-finanzen</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1024,9 +1066,27 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-datenimport-csv-excel</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-datev-schnittstelle</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-deployment</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-dsgvo-datenschutz-komplett</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1037,6 +1097,12 @@
   </url>
   <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-ecommerce</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-einkauf-purchase</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1054,7 +1120,67 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fertigung-produktion</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-agenturen</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-autohaus</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-bauunternehmen</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-dienstleister</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-ecommerce-shop</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-gastro-restaurant</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-grosshandel</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-handwerker</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-hotel-hospitality</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-immobilien</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1066,7 +1192,37 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-lebensmittel</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-mittelstand</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-startup</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-fuer-vereine</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-gobd-konform</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-helpdesk-support</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1096,13 +1252,37 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-jahresabschluss-bilanz</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-kassensystem-tse</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-kosten</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-lagerverwaltung-wms</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-logistics</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-lohnabrechnung-payroll</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1156,13 +1336,43 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-personalverwaltung-hr</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-pos</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-projektmanagement</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-qualitaetsmanagement</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-rechnungen-erstellen</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-reporting</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-revisionssicher-archivieren</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1186,6 +1396,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-steuerberater-export</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-systemhaus</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1193,6 +1409,18 @@
   </url>
   <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-training</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-umsatzsteuer-voranmeldung</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-verkauf-sales</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1210,7 +1438,55 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-datev-vergleich</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-lexoffice-vergleich</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-microsoft-dynamics</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-netsuite-vergleich</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-sage-vergleich</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-sap-vergleich</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-scopevisio-vergleich</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-sevdesk-vergleich</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-vs-weclapp-vergleich</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1222,7 +1498,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-website-builder</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://odoo-experten-deutschland.de/odoo/odoo-workflow-automation</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-xrechnung-elektronisch</loc>
+    <lastmod>2026-01-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://odoo-experten-deutschland.de/odoo/odoo-zugferd-e-rechnung</loc>
     <lastmod>2026-01-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
