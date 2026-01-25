@@ -1,43 +1,44 @@
 # Robots.txt for odoo-experten-deutschland.de
-# Last updated: 2025-08-11
+# Last updated: 2025-01-25
 
 # Default crawler settings
 User-agent: *
 Allow: /
-Crawl-delay: 0
+Allow: *.js
+Allow: *.css
 
-# Block Cloudflare and system paths
-User-agent: *
+# Block system paths and non-content files
 Disallow: /cdn-cgi/
 Disallow: /.well-known/
 Disallow: /api/
 Disallow: /_next/
 Disallow: /node_modules/
 Disallow: /.git/
-Disallow: *.json$
-Disallow: *.md$
-Disallow: *.sh$
-Disallow: *.js$
-Disallow: *.map$
+Disallow: /templates/
+Disallow: /components/
 
-# Specific rules for search engines
+# Block utility/development files (by path, not extension)
+Disallow: /*-snippet
+Disallow: /*-component
+
+# Specific rules for major search engines
 User-agent: Googlebot
 Allow: /
-Crawl-delay: 0
+Allow: *.js
+Allow: *.css
 
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 0
+Allow: *.js
+Allow: *.css
 
 User-agent: Slurp
 Allow: /
-Crawl-delay: 0
 
 User-agent: DuckDuckBot
 Allow: /
-Crawl-delay: 0
 
-# Block bad bots
+# Block SEO tool bots
 User-agent: SemrushBot
 Disallow: /
 
@@ -50,15 +51,14 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-# Block duplicate content from www subdomain
-User-agent: *
-Disallow: https://www.odoo-experten-deutschland.de/
-Disallow: http://www.odoo-experten-deutschland.de/
-Disallow: http://odoo-experten-deutschland.de/
+User-agent: BLEXBot
+Disallow: /
 
-# Sitemap locations
+User-agent: DataForSeoBot
+Disallow: /
+
+# Sitemap location
 Sitemap: https://odoo-experten-deutschland.de/sitemap.xml
-Sitemap: https://odoo-experten-deutschland.de/rss.xml
 
-# Preferred domain
+# Preferred domain (handled by vercel.json redirects)
 Host: odoo-experten-deutschland.de

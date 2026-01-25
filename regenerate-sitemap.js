@@ -3,7 +3,7 @@ const path = require('path');
 
 // Configuration
 const DOMAIN = 'https://odoo-experten-deutschland.de';
-const EXCLUDE_FILES = ['404.html', 'rss.html'];
+const EXCLUDE_FILES = ['404.html', 'rss.html', 'css-loading-snippet.html', 'logo-component.html'];
 const EXCLUDE_DIRS = ['components', 'templates', 'css', 'js', 'images'];
 
 // Priority mapping for different sections
