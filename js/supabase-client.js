@@ -3,18 +3,34 @@ const SUPABASE_URL = 'https://tbppogohivsxgiavbnvp.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRicHBvZ29oaXZzeGdpYXZibnZwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTE0MjEwNTAsImV4cCI6MjA2Njk5NzA1MH0.HxaYiQpNoUoQ06XDPwgKh9VvjBaf0wQSqplmo1wKipM';
 
 // Initialize Supabase client
-let supabase;
+let supabaseInstance;
 
 // Load Supabase library dynamically
 function loadSupabase() {
   return new Promise((resolve, reject) => {
+    // Check if already loaded
+    if (typeof supabase !== 'undefined' && supabase.createClient) {
+      supabaseInstance = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+      resolve(supabaseInstance);
+      return;
+    }
+
     const script = document.createElement('script');
     script.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
     script.onload = () => {
-      supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-      resolve(supabase);
+      // The Supabase v2 CDN exposes 'supabase' globally, not 'window.supabase'
+      if (typeof supabase !== 'undefined' && supabase.createClient) {
+        supabaseInstance = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+        resolve(supabaseInstance);
+      } else {
+        console.warn('Supabase library not available, site will work without dynamic content');
+        resolve(null);
+      }
     };
-    script.onerror = reject;
+    script.onerror = () => {
+      console.warn('Failed to load Supabase, site will work without dynamic content');
+      resolve(null);
+    };
     document.head.appendChild(script);
   });
 }
@@ -23,17 +39,18 @@ function loadSupabase() {
 const supabaseClient = {
   // Initialize the client
   async init() {
-    if (!supabase) {
+    if (!supabaseInstance) {
       await loadSupabase();
     }
-    return supabase;
+    return supabaseInstance;
   },
 
   // Fetch all articles with optional filters
   async getArticles(filters = {}) {
-    await this.init();
-    
-    let query = supabase
+    const client = await this.init();
+    if (!client) return [];
+
+    let query = client
       .from('articles')
       .select('*')
       .eq('status', 'published')
@@ -59,54 +76,57 @@ const supabaseClient = {
 
   // Fetch single article by slug
   async getArticleBySlug(slug) {
-    await this.init();
-    
-    const { data, error } = await supabase
+    const client = await this.init();
+    if (!client) return null;
+
+    const { data, error } = await client
       .from('articles')
       .select('*')
       .eq('url_slug', slug)
       .single();
-    
+
     if (error) {
       console.error('Error fetching article:', error);
       return null;
     }
-    
+
     return data;
   },
 
   // Fetch author by ID
   async getAuthor(authorId) {
-    await this.init();
-    
-    const { data, error } = await supabase
+    const client = await this.init();
+    if (!client) return null;
+
+    const { data, error } = await client
       .from('authors')
       .select('*')
       .eq('id', authorId)
       .single();
-    
+
     if (error) {
       console.error('Error fetching author:', error);
       return null;
     }
-    
+
     return data;
   },
 
   // Fetch all authors
   async getAuthors() {
-    await this.init();
-    
-    const { data, error } = await supabase
+    const client = await this.init();
+    if (!client) return [];
+
+    const { data, error } = await client
       .from('authors')
       .select('*')
       .order('name');
-    
+
     if (error) {
       console.error('Error fetching authors:', error);
       return [];
     }
-    
+
     return data;
   }
 };
