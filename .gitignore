@@ -38,3 +38,7 @@ manual-deploy.sh
 # Backup files
 *.bak
 *.backup
+
+# Claude/AI agent files
+.agents/
+.claude/
