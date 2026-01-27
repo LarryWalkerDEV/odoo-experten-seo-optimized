@@ -82,10 +82,13 @@ function generateSitemap() {
   xml += '        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9\n';
   xml += '        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">\n';
   
+  // Fixed date for sitemap (avoid future dates)
+  const LASTMOD_DATE = '2025-01-25';
+
   // Add homepage first
   xml += '  <url>\n';
   xml += `    <loc>${DOMAIN}/</loc>\n`;
-  xml += `    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>\n`;
+  xml += `    <lastmod>${LASTMOD_DATE}</lastmod>\n`;
   xml += '    <changefreq>weekly</changefreq>\n';
   xml += '    <priority>1.0</priority>\n';
   xml += '  </url>\n';
@@ -105,7 +108,7 @@ function generateSitemap() {
     
     xml += '  <url>\n';
     xml += `    <loc>${DOMAIN}/${url}</loc>\n`;
-    xml += `    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>\n`;
+    xml += `    <lastmod>${LASTMOD_DATE}</lastmod>\n`;
     xml += `    <changefreq>${getChangeFreq(file)}</changefreq>\n`;
     xml += `    <priority>${getPriority(file)}</priority>\n`;
     xml += '  </url>\n';
